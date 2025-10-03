@@ -1,0 +1,3 @@
+1. I want learn react,js properly.
+2. I want to solve DSA problems.
+3. I want to learn how to apply CSS effectively which would make a website look good.
